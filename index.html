@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRACE 刻迹 — 记录轨迹，见证痕迹。</title>
+  <meta name="description" content="TRACE 刻迹：无屏、可磁吸拆装的智能编织金属手环。腕间无屏，铁上刻迹。用六轴动作传感与可解释动作间复盘，让每一次力量训练都有迹可循。">
+  <link rel="icon" type="image/png" href="./assets/logo-mark-silver.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+SC:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css?v=11">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="nav-inner">
+      <a href="#top" class="brand-lockup" aria-label="TRACE 刻迹 首页">
+        <img src="./assets/logo-mark-silver.png" alt="TRACE 刻迹 标志" class="brand-mark brand-mark--light">
+        <img src="./assets/logo-mark-dark.png" alt="TRACE 刻迹 标志" class="brand-mark brand-mark--dark">
+        <span class="brand-wordmark">
+          <span>TRACE</span>
+          <span class="brand-divider" aria-hidden="true"></span>
+          <span class="brand-cn">刻迹</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#form">无屏首饰</a>
+        <a href="#dual-ring">双环同构</a>
+        <a href="#experience">训练节律</a>
+        <a href="#intelligence">算法引擎</a>
+        <a href="#craft">工艺与材质</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn--primary btn--nav btn--nav-desktop" data-action="open-studio">
+          <span data-studio-label>进入 3D 算法实验室</span>
+          <span class="btn-arrow" aria-hidden="true">↗</span>
+        </button>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <a href="#form" data-drawer-link>无屏首饰</a>
+    <a href="#dual-ring" data-drawer-link>双环同构</a>
+    <a href="#experience" data-drawer-link>训练节律</a>
+    <a href="#intelligence" data-drawer-link>算法引擎</a>
+    <a href="#craft" data-drawer-link>工艺与材质</a>
+    <button type="button" class="btn btn--primary" data-action="open-studio" style="margin-top: 8px; width: 100%;">
+      <span data-studio-label>进入 3D 算法实验室</span>
+      <span class="btn-arrow" aria-hidden="true">↗</span>
+    </button>
+  </div>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero" data-nav-theme="light">
+      <div class="hero-media">
+        <img src="./assets/hero-gym-dark.jpg" alt="TRACE 刻迹 力量训练腕间佩戴实景">
+      </div>
+
+      <div class="container">
+        <div class="hero-content reveal">
+          <div class="eyebrow">TRACE 刻迹 <span aria-hidden="true">/</span> MOVEMENT OBJECT 01</div>
+          <h1 class="hero-title"><span class="nowrap">记录轨迹，</span><span class="nowrap hero-title-secondary">见证痕迹。</span></h1>
+          <p class="hero-subtitle">腕间无屏，铁上刻迹。</p>
+          <p class="hero-lead">一枚为日常而生的金属手环，也是一套读懂力量动作的感知系统。</p>
+          <div class="hero-cta-row">
+            <button type="button" class="btn btn--primary" data-action="open-studio">
+              <span data-studio-label>进入 3D 算法实验室</span>
+              <span class="btn-arrow" aria-hidden="true">↗</span>
+            </button>
+            <a href="#form" class="btn btn--ghost">
+              <span>探索设计语言</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-specs reveal">
+          <div class="hero-spec-item">
+            <span class="hero-spec-label">FORM · 全天候形态</span>
+            <span class="hero-spec-value">100% 无屏无光 · 机械表自然叠戴</span>
+          </div>
+          <div class="hero-spec-item">
+            <span class="hero-spec-label">KIT · 双环同构套装</span>
+            <span class="hero-spec-value">两枚硬件同构 · 支持单环独立使用</span>
+          </div>
+          <div class="hero-spec-item">
+            <span class="hero-spec-label">INTELLIGENCE · 节律反馈</span>
+            <span class="hero-spec-value">练中到位轻震 · 动作间五项百分制复盘</span>
+          </div>
+        </div>
+      </div>
+      <figure class="hero-product" aria-label="TRACE 刻迹智能编织金属手环产品结构图">
+        <img src="./assets/craft-3view-hero.jpg" alt="拉丝钛银与石墨编织手环三视图">
+        <span class="hero-product-index">FIG. 01 <i></i> DUAL-RING KIT</span>
+        <span class="hero-product-note">BRUSHED TITANIUM<br>GRAPHITE WEAVE</span>
+      </figure>
+    </section>
+
+    <!-- SECTION 1: FORM & LIFESTYLE -->
+    <section class="section section--obsidian" id="form">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <div class="eyebrow">01 · SCREEN-FREE JEWELRY</div>
+            <h2 class="section-title">离开健身房，<br>依然愿意每天佩戴。</h2>
+          </div>
+          <p class="section-desc">
+            不必在日常审美与专业训练之间妥协。我们拿掉了屏幕、指示灯与运动表带感，用 1/3 拉丝金属弧衔接 2/3 高密度双股哑光编织绳，让科技彻底隐入穿着细节。
+          </p>
+        </div>
+
+        <div class="editorial-grid reveal">
+          <figure class="editorial-card editorial-card--primary">
+            <img src="./assets/lifestyle-watch-stack.jpg" alt="TRACE 刻迹 与机械表日常叠戴">
+            <figcaption class="editorial-caption">
+              <span class="editorial-caption-kicker">ALL-DAY STACKING · 日常叠戴</span>
+              <span class="editorial-caption-title">手表在前，刻迹在后</span>
+              <span class="editorial-caption-sub">无屏、无发光、零消息推送干扰，从容过渡会议桌、咖啡馆与力量训练区。</span>
+            </figcaption>
+          </figure>
+
+          <div class="editorial-stack">
+            <figure class="editorial-card">
+              <img src="./assets/lifestyle-gym-woman.jpg" alt="TRACE 刻迹 力量训练静息佩戴">
+              <figcaption class="editorial-caption">
+                <span class="editorial-caption-kicker">CONTROL & POISE</span>
+                <span class="editorial-caption-title">克制线条，专为力量控制而生</span>
+              </figcaption>
+            </figure>
+
+            <figure class="editorial-card">
+              <img src="./assets/lifestyle-casual.jpg" alt="TRACE 刻迹 城市日常穿搭">
+              <figcaption class="editorial-caption">
+                <span class="editorial-caption-kicker">OFF-DUTY FORM</span>
+                <span class="editorial-caption-title">双股斜纹编织，轻盈贴腕</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="philosophy-pillars reveal">
+          <div>
+            <div class="pillar-num tabular">01</div>
+            <h3 class="pillar-title">零屏幕干扰</h3>
+            <p class="pillar-text">不亮屏、不弹窗、不抢夺注意力。力量训练需要全神贯注的呼吸与发力，而非低头看表。</p>
+          </div>
+          <div>
+            <div class="pillar-num tabular">02</div>
+            <h3 class="pillar-title">摆脱机位与摆拍</h3>
+            <p class="pillar-text">无需在公共健身房架三脚架、找角度或担心他人入镜。戴上即练，动作感知与身体同步。</p>
+          </div>
+          <div>
+            <div class="pillar-num tabular">03</div>
+            <h3 class="pillar-title">控制 · 自信 · 自律</h3>
+            <p class="pillar-text">服务于注重线条美感与动作质量的力量训练者，把看不见的发力控制沉淀为长期进步曲线。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: DUAL-RING MODULAR ARCHITECTURE -->
+    <section class="section section--stone" id="dual-ring" data-nav-theme="light">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <div class="eyebrow">02 · MODULAR DUAL-RING</div>
+            <h2 class="section-title">一拆多用，<br>双环同构套装。</h2>
+          </div>
+          <p class="section-desc">
+            外置倒 U 形金属电子核可单手从首饰环身顺滑推拆，脱离腕部束缚，贴合铁质器械或换戴大臂、脚踝——用极简模块化结构，覆盖真实力量训练的多样姿态。
+          </p>
+        </div>
+
+        <div class="dual-stage reveal">
+          <div class="dual-visual">
+            <img src="./assets/mode-equipment.jpg" alt="TRACE 刻迹 电子核拆卸吸附至器械" id="modeImage">
+            <span class="dual-visual-badge" id="modeBadge">单手推拆 · 电子核贴合铁质器械</span>
+          </div>
+
+          <div>
+            <div class="mode-list" role="tablist" aria-label="佩戴与放置模式">
+              <button type="button" class="mode-item is-active" data-mode="equipment" role="tab" aria-selected="true">
+                <span class="mode-index tabular">01</span>
+                <div>
+                  <div class="mode-name">器械贴合 <span class="mode-tag">核心形态</span></div>
+                  <p class="mode-copy">推拆金属电子核，直接贴合龙门架配重片或铁质器械，无需高价智能器械即可感知运动轨迹。</p>
+                </div>
+                <span class="mode-dot" aria-hidden="true"></span>
+              </button>
+
+              <button type="button" class="mode-item" data-mode="wrist" role="tab" aria-selected="false">
+                <span class="mode-index tabular">02</span>
+                <div>
+                  <div class="mode-name">腕间单环 <span class="mode-tag">当前主线</span></div>
+                  <p class="mode-copy">日常通勤与自由重量训练时仅戴单环即可独立工作，零负担记录每次举起与下放。</p>
+                </div>
+                <span class="mode-dot" aria-hidden="true"></span>
+              </button>
+
+              <button type="button" class="mode-item" data-mode="arm" role="tab" aria-selected="false">
+                <span class="mode-index tabular">03</span>
+                <div>
+                  <div class="mode-name">大臂 / 脚踝扩展</div>
+                  <p class="mode-copy">右侧折面金属滑扣支持无级调长，推举或需要佩戴护腕时轻松移至大臂，绝不硌手。</p>
+                </div>
+                <span class="mode-dot" aria-hidden="true"></span>
+              </button>
+
+              <button type="button" class="mode-item" data-mode="dual" role="tab" aria-selected="false">
+                <span class="mode-index tabular">04</span>
+                <div>
+                  <div class="mode-name">双环时空协同 <span class="mode-tag">P1 演进</span></div>
+                  <p class="mode-copy">两枚硬件 100% 同构，按需同时启用腕部与器械、腕与大臂或双腕对照（双环融合为 P1 演进目标）。</p>
+                </div>
+                <span class="mode-dot" aria-hidden="true"></span>
+              </button>
+            </div>
+
+            <div class="kit-note">
+              <strong>售卖形态锁定：</strong>仅提供<strong>双环同构套装（Dual-Ring Kit）</strong>——两枚环结构与元器件 100% 一致，日常可只戴单环独立使用，进阶随时进入双点协同。
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: EXPERIENCE LOOP -->
+    <section class="section section--obsidian" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">03 · TRAINING RHYTHM</div>
+          <h2 class="section-title">练中只给确认，<br>复盘留给动作之间。</h2>
+          <p class="section-desc">
+            力量训练最忌中途被打断或反复纠错。TRACE 刻迹将交互克制地拆分为三个呼吸般的节拍——不制造焦虑，只在最恰当的时刻给到反馈。
+          </p>
+        </div>
+
+        <div class="loop-grid reveal">
+          <!-- Step 1 -->
+          <article class="loop-card">
+            <div>
+              <div class="loop-meta">
+                <span>BEFORE SET</span>
+                <span class="tabular">01</span>
+              </div>
+              <div class="loop-icon-box" aria-hidden="true">
+                <svg width="56" height="36" viewBox="0 0 56 36" fill="none">
+                  <line x1="4" y1="18" x2="4" y2="18" stroke="#8A8F96" stroke-width="1.5" stroke-linecap="round"/>
+                  <line x1="12" y1="12" x2="12" y2="24" stroke="#8A8F96" stroke-width="1.5" stroke-linecap="round"/>
+                  <line x1="20" y1="7" x2="20" y2="29" stroke="#C9CCD1" stroke-width="1.5" stroke-linecap="round"/>
+                  <line x1="28" y1="3" x2="28" y2="33" stroke="#F2F3F5" stroke-width="1.5" stroke-linecap="round"/>
+                  <line x1="36" y1="9" x2="36" y2="27" stroke="#C9CCD1" stroke-width="1.5" stroke-linecap="round"/>
+                  <line x1="44" y1="14" x2="44" y2="22" stroke="#8A8F96" stroke-width="1.5" stroke-linecap="round"/>
+                  <line x1="52" y1="18" x2="52" y2="18" stroke="#8A8F96" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3 class="loop-title">练前 · 语音声明动作与重量</h3>
+              <p class="loop-desc">
+                换动作前轻声说出动作名称与自报重量，无需掏出手机逐项点选；手机端同步保留轻点确认兜底。
+              </p>
+            </div>
+            <div class="loop-foot">“开始，哑铃二头弯举，12.5 公斤”</div>
+          </article>
+
+          <!-- Step 2 -->
+          <article class="loop-card">
+            <div>
+              <div class="loop-meta">
+                <span>DURING REP</span>
+                <span class="tabular">02</span>
+              </div>
+              <div class="loop-icon-box" aria-hidden="true">
+                <svg width="56" height="36" viewBox="0 0 56 36" fill="none">
+                  <circle cx="28" cy="18" r="4" fill="#F2F3F5"/>
+                  <circle cx="28" cy="18" r="10" stroke="#C9CCD1" stroke-width="1.2" stroke-opacity="0.7"/>
+                  <circle cx="28" cy="18" r="16.5" stroke="#8A8F96" stroke-width="1" stroke-dasharray="2 3" stroke-opacity="0.55"/>
+                </svg>
+              </div>
+              <h3 class="loop-title">练中 · 到位单次正向轻震</h3>
+              <p class="loop-desc">
+                100 Hz 六轴 IMU 静默采集。每次动作触及目标区瞬间，微型线性马达正向轻震一次（支持可选耳机短音），绝不播报批评或刺耳警报。
+              </p>
+            </div>
+            <div class="loop-foot">零负向打断 · 让体感确认融入每一次发力</div>
+          </article>
+
+          <!-- Step 3 -->
+          <article class="loop-card">
+            <div>
+              <div class="loop-meta">
+                <span>BETWEEN SETS</span>
+                <span class="tabular">03</span>
+              </div>
+              <div class="loop-icon-box" aria-hidden="true">
+                <svg width="56" height="36" viewBox="0 0 56 36" fill="none">
+                  <path d="M4 28 C14 27, 20 8, 30 9 C40 10, 44 25, 52 26" stroke="#8A8F96" stroke-width="1.2" stroke-dasharray="3 3"/>
+                  <path d="M4 28 C15 26, 21 6, 30 8" stroke="#7DD3FC" stroke-width="1.8" stroke-linecap="round"/>
+                  <path d="M30 8 C39 10, 44 24, 52 25" stroke="#C4B5FD" stroke-width="1.8" stroke-linecap="round"/>
+                  <circle cx="30" cy="8" r="2.5" fill="#F2F3F5"/>
+                </svg>
+              </div>
+              <h3 class="loop-title">动作间 · 百分制评价与建议</h3>
+              <p class="loop-desc">
+                放下器械的组间间隙，手机呈现上一个动作的可解释百分制评价、实际与参考轨迹对比，以及一句温和直接的下一组调整提示。
+              </p>
+            </div>
+            <div class="loop-foot">先肯定具体进步，再给一条可执行细节</div>
+          </article>
+        </div>
+
+        <figure class="training-feature reveal">
+          <img src="./assets/hero-gym-dark.jpg" alt="力量训练中，TRACE 刻迹记录腕部与杠铃的运动轨迹">
+          <figcaption class="training-feature-copy">
+            <span class="training-feature-kicker">STAY IN THE MOMENT</span>
+            <strong>把注意力，<br>留给每一次发力。</strong>
+            <span>不必低头看屏幕。动作之后，再看见自己的进步。</span>
+          </figcaption>
+          <span class="training-feature-index">TRACE / TRAINING 03</span>
+        </figure>
+      </div>
+    </section>
+
+    <!-- SECTION 4: ALGORITHM INTELLIGENCE & 3D STUDIO PORTAL -->
+    <section class="section section--obsidian-soft" id="intelligence">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <div class="eyebrow">04 · MOTION INTELLIGENCE</div>
+            <h2 class="section-title">可解释动作算法，<br>每一分皆有迹可循。</h2>
+          </div>
+          <p class="section-desc">
+            围绕四大经典力量动作，将 100 Hz 六轴惯性传感与动作先验模板融合，在动作之间输出透明的五项维度评分、轨迹对照与教练口吻建议。
+          </p>
+        </div>
+
+        <!-- Sleek App Review Card Preview -->
+        <div class="intelligence-shell reveal">
+          <div class="intelligence-topbar">
+            <div class="movement-tabs" role="tablist" aria-label="四大标准核心动作">
+              <button type="button" class="movement-tab is-active" data-move="curl" role="tab" aria-selected="true">哑铃二头弯举</button>
+              <button type="button" class="movement-tab" data-move="press" role="tab" aria-selected="false">哑铃肩推</button>
+              <button type="button" class="movement-tab" data-move="lateral" role="tab" aria-selected="false">哑铃侧平举</button>
+              <button type="button" class="movement-tab" data-move="row" role="tab" aria-selected="false">坐姿拉索划船</button>
+            </div>
+
+            <div class="provenance-pill">
+              <span class="provenance-dot" aria-hidden="true"></span>
+              <span>界面示例 · 离线仿真基准（simulated）</span>
+            </div>
+          </div>
+
+          <div class="intelligence-body">
+            <!-- Left: Trajectory Overlay -->
+            <div class="trajectory-panel">
+              <div>
+                <div class="panel-header-row" style="margin-bottom: 16px;">
+                  <span class="panel-label">TRAJECTORY OVERLAY · 轨迹对照</span>
+                  <span class="panel-submeta" id="movePlane">矢状面弯举弧线</span>
+                </div>
+
+                <div class="trajectory-canvas-wrap">
+                  <svg class="trajectory-svg" viewBox="0 0 460 260" fill="none" id="trajectorySvg" aria-label="实际轨迹与参考轨迹对比图">
+                    <!-- Minimal Precision Grid -->
+                    <g stroke="rgba(242,243,245,0.06)" stroke-width="1">
+                      <line x1="28" y1="44" x2="432" y2="44"/>
+                      <line x1="28" y1="104" x2="432" y2="104"/>
+                      <line x1="28" y1="164" x2="432" y2="164"/>
+                      <line x1="28" y1="224" x2="432" y2="224"/>
+                      <line x1="110" y1="26" x2="110" y2="236"/>
+                      <line x1="230" y1="26" x2="230" y2="236"/>
+                      <line x1="350" y1="26" x2="350" y2="236"/>
+                    </g>
+
+                    <!-- Reference Trajectory -->
+                    <path id="svgRefPath" d="M 54 218 C 122 212, 168 62, 234 58 C 300 54, 344 210, 408 218" stroke="#C9CCD1" stroke-opacity="0.48" stroke-width="1.6" stroke-dasharray="5 5" fill="none"/>
+
+                    <!-- Actual Concentric & Eccentric -->
+                    <path id="svgConcPath" class="traj-path-animated" d="M 54 218 C 120 208, 174 68, 236 60" stroke="#7DD3FC" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+                    <path id="svgEccPath" class="traj-path-animated" d="M 236 60 C 296 54, 348 198, 408 215" stroke="#C4B5FD" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+
+                    <!-- Peak Trigger Point -->
+                    <circle id="svgPeakHalo" cx="236" cy="60" r="11" stroke="#F2F3F5" stroke-opacity="0.28" stroke-width="1"/>
+                    <circle id="svgPeakDot" cx="236" cy="60" r="3.6" fill="#F2F3F5"/>
+                    <text id="svgPeakLabel" x="251" y="57" fill="#C9CCD1" font-size="11" font-family="Inter, Noto Sans SC, sans-serif">到位触发 · 轻震 1 次</text>
+                  </svg>
+
+                  <div class="trajectory-legend">
+                    <span class="legend-item"><span class="legend-line legend-line--concentric"></span>实际轨迹 · 向心阶段</span>
+                    <span class="legend-item"><span class="legend-line legend-line--eccentric"></span>实际轨迹 · 离心阶段</span>
+                    <span class="legend-item"><span class="legend-line legend-line--ref"></span>标准动作参考线</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="telemetry-strip">
+                <div class="telemetry-cell">
+                  <div class="telemetry-k">参考单次周期</div>
+                  <div class="telemetry-v tabular" id="moveCycle">2.60 s</div>
+                </div>
+                <div class="telemetry-cell">
+                  <div class="telemetry-k">参考离心控制</div>
+                  <div class="telemetry-v tabular" id="moveEccentric">1.40 s</div>
+                </div>
+                <div class="telemetry-cell">
+                  <div class="telemetry-k">满幅参考基准</div>
+                  <div class="telemetry-v tabular" id="moveRange">93%</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Between-Sets 100-Point Evaluation -->
+            <div class="review-panel">
+              <div>
+                <div class="panel-header-row" style="margin-bottom: 18px;">
+                  <span class="panel-label">BETWEEN-SETS SCORE · 上一组评价</span>
+                  <span class="panel-submeta tabular" id="moveSetMeta">第 3 组 · 8 次</span>
+                </div>
+
+                <div class="score-hero-row">
+                  <div class="score-number-wrap">
+                    <span class="score-big tabular" id="moveScore">91</span>
+                    <span class="score-denom tabular">/ 100</span>
+                  </div>
+                  <div class="score-context">
+                    <span class="score-tag" id="moveTag">动作控制稳定</span>
+                    <span class="score-weight-note" id="moveWeight">语音自报 · 单侧 12.5 kg</span>
+                  </div>
+                </div>
+
+                <div class="metrics-list" style="margin-top: 22px;" id="metricsList">
+                  <div class="metric-row">
+                    <span class="metric-name">动作完成度 <span class="metric-weight tabular">35%</span></span>
+                    <span class="metric-val tabular">94</span>
+                    <div class="metric-bar-track"><div class="metric-bar-fill" style="width: 94%;"></div></div>
+                  </div>
+                  <div class="metric-row">
+                    <span class="metric-name">轨迹相似度 <span class="metric-weight tabular">20%</span></span>
+                    <span class="metric-val tabular">91</span>
+                    <div class="metric-bar-track"><div class="metric-bar-fill" style="width: 91%;"></div></div>
+                  </div>
+                  <div class="metric-row">
+                    <span class="metric-name">稳定平滑度 <span class="metric-weight tabular">15%</span></span>
+                    <span class="metric-val tabular">90</span>
+                    <div class="metric-bar-track"><div class="metric-bar-fill" style="width: 90%;"></div></div>
+                  </div>
+                  <div class="metric-row">
+                    <span class="metric-name">节奏与离心 <span class="metric-weight tabular">15%</span></span>
+                    <span class="metric-val tabular">86</span>
+                    <div class="metric-bar-track"><div class="metric-bar-fill" style="width: 86%;"></div></div>
+                  </div>
+                  <div class="metric-row">
+                    <span class="metric-name">组内保持度 <span class="metric-weight tabular">15%</span></span>
+                    <span class="metric-val tabular">92</span>
+                    <div class="metric-bar-track"><div class="metric-bar-fill" style="width: 92%;"></div></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="coach-note-box">
+                <div class="coach-note-label">NEXT-SET CUE · 下一组建议</div>
+                <p class="coach-note-text" id="moveCoachTip">
+                  前六次顶点高度与回落节奏都很扎实；最后两次略微加快了离心，下一组下放再稳住半拍，轨迹会更干净。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- External 3D Studio Portal Card -->
+        <div class="studio-portal reveal">
+          <div class="studio-portal-copy">
+            <div class="studio-portal-kicker">ALGORITHM LAB · 实时交互入口</div>
+            <h3 class="studio-portal-title">进入 TRACE 3D 动作实验室</h3>
+            <p class="studio-portal-desc">
+              完整体验 81 骨三维运动人模、四大标准动作 112 组确定性仿真回放与真实 IMU 结合分析，逐次查看实际轨迹、横向波动与五项可解释评分细节。
+            </p>
+          </div>
+          <div class="studio-portal-actions">
+            <button type="button" class="btn btn--primary" data-action="open-studio">
+              <span data-studio-label>进入 3D 算法实验室</span>
+              <span class="btn-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button type="button" class="btn btn--subtle" data-action="open-agent-modal">
+              <span>练后异步 Agent 摘要示例</span>
+            </button>
+          </div>
+        </div>
+
+        <p class="boundary-footnote reveal">
+          透明边界说明：当前算法演示基于单活动环「动作先验模板 + 100 Hz 六轴 IMU 融合」短窗口相对轨迹复原，输出同算法版本下的动作质量参考分，并非自由空间光学动捕、肌电（EMG）测量或医疗诊断；负重数据源自训练前语音自报；双环时空融合与实测标定持续演进中。
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION 5: CRAFT & CMF ATELIER (WARM STONE GALLERY) -->
+    <section class="section section--stone" id="craft" data-nav-theme="light">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <div class="eyebrow">05 · INDUSTRIAL CRAFT</div>
+            <h2 class="section-title">毫米级精密结构，<br>首饰级材质触感。</h2>
+          </div>
+          <p class="section-desc">
+            围绕真实元器件包络精雕每一处弧面与滑配公差：外置电子核单手顺滑推拆，内部弹簧限位扣牢靠贴腕，成品呈现全封闭拉丝金属质感。
+          </p>
+        </div>
+
+        <!-- Structural Anatomy -->
+        <div class="craft-anatomy reveal">
+          <figure class="stone-frame">
+            <img src="./assets/craft-cutaway.jpg" alt="TRACE 刻迹 内部结构拆解与可拆卸金属电子核透视">
+            <figcaption class="stone-caption">
+              <span>双件模块化结构 · 倒 U 形金属电子核与内置锁扣</span>
+              <span>* 透明渲染仅作结构拆解示意，成品为全封闭外观</span>
+            </figcaption>
+          </figure>
+
+          <div class="spec-table">
+            <div class="spec-row">
+              <span class="spec-k">环身比例</span>
+              <span class="spec-v">底部 1/3 拉丝金属弧（~120°）× 2/3 双股高密度哑光斜纹编织绳（~240°）</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-k">贴腕几何</span>
+              <span class="spec-v tabular">贴腕内径约 58 × 45 mm · 金属弧宽 12.40 mm · 弧长约 63.8 mm</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-k">可拆电子核</span>
+              <span class="spec-v tabular">弧长 32.6 mm · 顶外宽 16.8 mm · 总高约 7.25 mm · 单侧 0.12 mm 精密滑配</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-k">内在硬件</span>
+              <span class="spec-v">100 Hz 六轴 IMU · 侧壁 4 孔微阵列麦 · 微型线性振动马达 · 低功耗蓝牙</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-k">佩戴调节</span>
+              <span class="spec-v">左侧紧凑弧形挂钩锁扣 + 右侧折面金属滑扣，无级调长适配腕、臂与踝</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CMF Explorer -->
+        <div class="cmf-grid reveal">
+          <div class="cmf-controls">
+            <div>
+              <div class="eyebrow" style="margin-bottom: 14px;">CMF ATELIER · 3 金属 × 6 编织绳</div>
+              <h3 class="section-title" style="font-size: clamp(1.5rem, 2.5vw, 2.15rem); margin-bottom: 10px;">
+                18 种克制搭配，<br>银黑为骨。
+              </h3>
+              <p class="section-desc" style="font-size: 14.5px;">
+                三款拉丝金属饰面搭配六色全编织哑光绳体，主推拉丝钛银配石墨炭灰，亦可随日常穿着与运动场景自由切换。
+              </p>
+            </div>
+
+            <div>
+              <div class="cmf-group-label">金属饰面 · METAL FINISH</div>
+              <div class="swatch-row" id="metalSwatches">
+                <button type="button" class="swatch-btn is-active" data-metal="silver">
+                  <span class="swatch-dot" style="background: #B8B5AE;"></span>
+                  <span>拉丝钛银</span>
+                </button>
+                <button type="button" class="swatch-btn" data-metal="gold">
+                  <span class="swatch-dot" style="background: #C8B088;"></span>
+                  <span>拉丝香槟金</span>
+                </button>
+                <button type="button" class="swatch-btn" data-metal="gunmetal">
+                  <span class="swatch-dot" style="background: #3B3C3E;"></span>
+                  <span>拉丝枪灰黑</span>
+                </button>
+              </div>
+            </div>
+
+            <div>
+              <div class="cmf-group-label">高密度编织绳 · BRAIDED CORD</div>
+              <div class="swatch-row" id="cordSwatches">
+                <button type="button" class="swatch-btn is-active" data-cord="charcoal">
+                  <span class="swatch-dot" style="background: #4A4E54;"></span>
+                  <span>石墨炭灰</span>
+                </button>
+                <button type="button" class="swatch-btn" data-cord="cobalt">
+                  <span class="swatch-dot" style="background: #23479E;"></span>
+                  <span>克莱因钴蓝</span>
+                </button>
+                <button type="button" class="swatch-btn" data-cord="terracotta">
+                  <span class="swatch-dot" style="background: #A94B30;"></span>
+                  <span>陶土橘</span>
+                </button>
+                <button type="button" class="swatch-btn" data-cord="forest">
+                  <span class="swatch-dot" style="background: #1F4532;"></span>
+                  <span>森林墨绿</span>
+                </button>
+                <button type="button" class="swatch-btn" data-cord="burgundy">
+                  <span class="swatch-dot" style="background: #5C1F2B;"></span>
+                  <span>勃艮第酒红</span>
+                </button>
+                <button type="button" class="swatch-btn" data-cord="oat">
+                  <span class="swatch-dot" style="background: #CBBFA8;"></span>
+                  <span>燕麦沙米</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="cmf-active-summary">
+              <div class="cmf-active-title" id="cmfTitle">拉丝钛银 × 石墨炭灰</div>
+              <p class="cmf-active-note" id="cmfNote">品牌主视觉搭配：冷调拉丝金属光泽与深炭灰双股斜纹编织，最易与精钢机械表及极简衣橱融合。</p>
+            </div>
+          </div>
+
+          <figure class="cmf-showcase">
+            <img src="./assets/craft-3view-hero.jpg" alt="TRACE 刻迹 拉丝钛银配石墨炭灰三视图" id="cmfImage">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: BRAND EMBLEM, CLOSING & FOOTER -->
+    <section class="closing-section" id="closing">
+      <div class="container">
+        <div class="brand-story-grid reveal">
+          <div class="emblem-stage">
+            <img src="./assets/logo-mark-silver.png" alt="TRACE 刻迹 官方 07 号短底梯形标志">
+          </div>
+
+          <div>
+            <div class="eyebrow">06 · IDENTITY & CONTINUITY</div>
+            <h2 class="section-title">无限轨迹，<br>凝练克制线条。</h2>
+            <p class="section-desc">
+              TRACE 刻迹标志以上方几何无限符象征周而复始的精准动作轨迹，下方六块柔和切面收束出清晰的力量轮廓——每一次克制的重复，终将在身体上留下痕迹。
+            </p>
+
+            <div class="vision-card">
+              <div class="vision-kicker">TRAINING CONTINUITY · 长期成长生态</div>
+              <p class="vision-text">
+                在扎实的动作反馈闭环之上，TRACE 刻迹延伸至<strong>「明星与达人训练计划」</strong>与练后异步个人 AI 教练摘要——跟着你欣赏的训练者开启计划，却始终沿着自己的真实轨迹一步步进步。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="closing-center reveal">
+          <h2 class="closing-headline"><span class="nowrap">记录轨迹，</span><span class="nowrap">见证痕迹。</span></h2>
+          <p class="closing-sub">腕间无屏，铁上刻迹。</p>
+          <div class="closing-actions">
+            <button type="button" class="btn btn--primary" data-action="open-studio">
+              <span data-studio-label>进入 3D 算法实验室</span>
+              <span class="btn-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button type="button" class="btn btn--ghost" data-action="open-gitee">
+              <span>查看 Gitee 开源仓</span>
+              <span class="btn-arrow" aria-hidden="true">↗</span>
+            </button>
+          </div>
+        </div>
+
+        <footer class="site-footer">
+          <div class="footer-left">
+            <img src="./assets/logo-lockup-light.png" alt="TRACE 刻迹">
+            <span data-project-badge>BayHack 2026 · 硬件赛道 · 健康医疗主题</span>
+          </div>
+          <div class="footer-links">
+            <a href="#form">产品形态</a>
+            <a href="#intelligence">算法引擎</a>
+            <a href="#craft">工业工艺</a>
+            <a href="#top">返回顶部 ↑</a>
+          </div>
+        </footer>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Modal: Studio / Gitee URL Placeholder & Async Agent Preview -->
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 class="modal-title" id="modalTitle">TRACE 3D 算法实验室入口</h3>
+        <button type="button" class="modal-close" id="modalClose" aria-label="关闭窗口">×</button>
+      </div>
+      <div id="modalBody"></div>
+      <div class="modal-actions" id="modalActions"></div>
+    </div>
+  </div>
+
+  <script src="./config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
